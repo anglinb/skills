@@ -1,0 +1,15 @@
+# Skills lock file for anglinb/skills.
+#
+# Lines may be:
+#   owner/repo                     -- skill from a GitHub repo (latest)
+#   owner/repo@<sha>               -- skill pinned to a SHA
+#   https://github.com/owner/repo  -- skill from a full URL
+#   git@github.com:owner/repo.git@<sha>
+#   npm:<package>[@<version>]      -- global npm package (`npm install -g`)
+#   ... :: <post-install command>  -- run a follow-up command after install
+#
+# Comments start with `#`. Blank lines are ignored.
+
+# agent-browser: browser automation CLI for AI agents.
+# `agent-browser install` downloads Chrome from Chrome for Testing on first run.
+npm:agent-browser :: agent-browser install
